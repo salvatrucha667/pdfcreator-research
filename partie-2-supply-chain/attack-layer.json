@@ -1,0 +1,301 @@
+{
+  "name": "RPT-2026-002 · PDFCreator 6.3.1 supply chain",
+  "versions": {
+    "attack": "20",
+    "navigator": "5.1.0",
+    "layer": "4.5"
+  },
+  "domain": "enterprise-attack",
+  "description": "Installeur PDFCreator Free 6.3.1 trojanisé (RAT Python VmBaseTool), serveur pdfforge, 20-23/11/2026. TLP:CLEAR. Source : salvatrucha667, RPT-2026-002.",
+  "filters": {
+    "platforms": [
+      "Windows"
+    ]
+  },
+  "sorting": 0,
+  "layout": {
+    "layout": "side",
+    "aggregateFunction": "average",
+    "showID": true,
+    "showName": true,
+    "showAggregateScores": false,
+    "countUnscored": false,
+    "expandedSubtechniques": "annotated"
+  },
+  "hideDisabled": false,
+  "techniques": [
+    {
+      "techniqueID": "T1195.002",
+      "tactic": "initial-access",
+      "score": 1,
+      "color": "#8fa3ff",
+      "comment": "Installeur remplacé sur le serveur de l'éditeur, relayé par WinGet et par une mise à jour automatique tierce.",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1195",
+      "tactic": "initial-access",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1204.002",
+      "tactic": "execution",
+      "score": 1,
+      "color": "#8fa3ff",
+      "comment": "L'utilisateur lance l'installeur (cas du téléchargement manuel).",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1204",
+      "tactic": "execution",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1059.006",
+      "tactic": "execution",
+      "score": 1,
+      "color": "#8fa3ff",
+      "comment": "pythonw.exe -m zippal, -m pytorch_rua, client winwheel.",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1059",
+      "tactic": "execution",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1053.005",
+      "tactic": "persistence",
+      "score": 1,
+      "color": "#8fa3ff",
+      "comment": "\\DefualtAutoUpdateForWindows, toutes les minutes.",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1053",
+      "tactic": "persistence",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1546.018",
+      "tactic": "persistence",
+      "score": 1,
+      "color": "#8fa3ff",
+      "comment": "sitecustomize.pyc chargé à chaque démarrage de l'interpréteur.",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1546",
+      "tactic": "persistence",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1548.002",
+      "tactic": "privilege-escalation",
+      "score": 1,
+      "color": "#8fa3ff",
+      "comment": "CMSTPLUA / ICMLuaUtil, puis tâche élevée SysUpd_tmp_task_add.",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1548",
+      "tactic": "privilege-escalation",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1564",
+      "tactic": "stealth",
+      "score": 1,
+      "color": "#8fa3ff",
+      "comment": "Valeur SD et XML de la tâche supprimés (Tarrask).",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1027.013",
+      "tactic": "stealth",
+      "score": 1,
+      "color": "#8fa3ff",
+      "comment": "gadget.7z protégée par mot de passe.",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1027",
+      "tactic": "stealth",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1070.004",
+      "tactic": "stealth",
+      "score": 1,
+      "color": "#8fa3ff",
+      "comment": "XML de la tâche et tâches éphémères supprimés.",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1070",
+      "tactic": "stealth",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1036",
+      "tactic": "stealth",
+      "score": 1,
+      "color": "#8fa3ff",
+      "comment": "PEB maquillé en C:\\Windows\\explorer.exe.",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1036.004",
+      "tactic": "stealth",
+      "score": 1,
+      "color": "#8fa3ff",
+      "comment": "Noms imitant des tâches Windows et Google.",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1070.006",
+      "tactic": "stealth",
+      "score": 1,
+      "color": "#8fa3ff",
+      "comment": "Modification des dates de fichiers (Relatech).",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1518.001",
+      "tactic": "discovery",
+      "score": 1,
+      "color": "#8fa3ff",
+      "comment": "Liste de 1 208 processus d'antivirus (Relatech).",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1518",
+      "tactic": "discovery",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1113",
+      "tactic": "collection",
+      "score": 1,
+      "color": "#8fa3ff",
+      "comment": "Flux vidéo de l'écran (pystreams).",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1071.001",
+      "tactic": "command-and-control",
+      "score": 1,
+      "color": "#8fa3ff",
+      "comment": "WebSocket vers un sous-domaine CloudFront.",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1071",
+      "tactic": "command-and-control",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1573.001",
+      "tactic": "command-and-control",
+      "score": 1,
+      "color": "#8fa3ff",
+      "comment": "AES-256-GCM, clé MD5(SALT) commune à toutes les victimes.",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1573",
+      "tactic": "command-and-control",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1567.002",
+      "tactic": "exfiltration",
+      "score": 1,
+      "color": "#8fa3ff",
+      "comment": "Envoi vers un stockage MinIO/S3 (Relatech).",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1567",
+      "tactic": "exfiltration",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1112",
+      "tactic": "defense-impairment",
+      "score": 1,
+      "color": "#8fa3ff",
+      "comment": "Valeur SD de la tâche supprimée dans TaskCache\\Tree.",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1572",
+      "tactic": "command-and-control",
+      "score": 1,
+      "color": "#8fa3ff",
+      "comment": "Tunnels KCP de l'implant (Relatech).",
+      "enabled": true,
+      "showSubtechniques": true
+    }
+  ],
+  "gradient": {
+    "colors": [
+      "#ffffff",
+      "#8fa3ff"
+    ],
+    "minValue": 0,
+    "maxValue": 1
+  },
+  "legendItems": [
+    {
+      "label": "Observé dans la campagne",
+      "color": "#8fa3ff"
+    }
+  ],
+  "metadata": [
+    {
+      "name": "TLP",
+      "value": "CLEAR"
+    },
+    {
+      "name": "Rapport",
+      "value": "RPT-2026-002"
+    }
+  ],
+  "links": [],
+  "showTacticRowBackground": true,
+  "tacticRowBackground": "#14181d",
+  "selectTechniquesAcrossTactics": false,
+  "selectSubtechniquesWithParent": false,
+  "selectVisibleTechniques": false
+}

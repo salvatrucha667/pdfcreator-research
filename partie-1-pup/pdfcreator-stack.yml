@@ -1,0 +1,132 @@
+# Règles Sigma : pile PDFCreator / PDF Architect, toutes versions
+# RPT-2026-001 · salvatrucha667 · TLP:CLEAR
+# Ancrées sur l'éditeur et les mécanismes, pas sur une version : aucun hash, aucun numéro de version.
+# Validées sur PDFCreator Free 6.3.1, à confirmer sur vos journaux pour les autres versions.
+title: Pile PDFCreator / PDF Architect - exécution d'un composant
+id: d647b255-36d5-4c63-bbe3-31cb62d958a7
+status: experimental
+description: Exécution d'un composant de la pile PDFCreator / PDF Architect (installeur, application, installeurs Architect), identifiée par les métadonnées PE et des noms de chemins stables.
+author: salvatrucha667
+date: 2026-12-12
+logsource:
+  product: windows
+  category: process_creation
+detection:
+  selection_meta:
+    - Company|contains: 'pdfforge'
+    - Product|contains:
+        - 'PDFCreator'
+        - 'PDF Architect'
+  selection_image:
+    Image|endswith:
+      - '\PDFCreator.exe'
+      - '\PDFCreatorSetup.exe'
+      - '\prtinter-installer-app.exe'
+  selection_architect:
+    Image|contains:
+      - '\PDF Architect'
+      - '\PDFArchitect'
+      - '\PDF_Architect'
+  condition: 1 of selection_*
+falsepositives:
+  - Usage autorisé d'une édition gérée de PDFCreator
+level: informational
+---
+title: Pile PDFCreator / PDF Architect - persistance et configuration
+id: cd30ca9d-a280-4379-8ecc-ea1177118122
+status: experimental
+description: Écriture dans les clés de l'éditeur, dans les moniteurs de port d'impression de la pile ou dans la valeur Run de PDFCreator.
+author: salvatrucha667
+date: 2026-12-12
+tags:
+  - attack.persistence
+  - attack.t1547.001
+  - attack.t1547.010
+logsource:
+  product: windows
+  category: registry_set
+detection:
+  selection_keys:
+    TargetObject|contains:
+      - '\SOFTWARE\pdfforge\'
+      - '\SOFTWARE\PDF Architect'
+      - '\SOFTWARE\WOW6432Node\PDF Architect'
+      - '\Control\Print\Monitors\pdfcmon\'
+      - '\Control\Print\Monitors\PDF Architect'
+  selection_run:
+    TargetObject|endswith: '\CurrentVersion\Run\PDFCreator'
+  condition: 1 of selection_*
+falsepositives:
+  - Usage autorisé d'une édition gérée de PDFCreator
+level: low
+---
+title: Spouleur d'impression - chargement du moniteur PDFCreator
+id: d31b9d6e-a34f-4c55-a480-7037651582cd
+status: experimental
+description: Le spouleur charge pdfcmon.dll, moniteur de port de PDFCreator. Révèle une installation active même si l'application n'est jamais lancée.
+author: salvatrucha667
+date: 2026-12-12
+tags:
+  - attack.persistence
+  - attack.t1547.010
+logsource:
+  product: windows
+  category: image_load
+detection:
+  selection:
+    Image|endswith: '\spoolsv.exe'
+    ImageLoaded|endswith: '\pdfcmon.dll'
+  condition: selection
+falsepositives:
+  - Usage autorisé d'une édition gérée de PDFCreator
+level: low
+---
+title: Pile PDFCreator / PDF Architect - résolution des domaines de l'éditeur
+id: b84c30da-d903-4103-aef0-b779aad3de2c
+status: experimental
+description: Résolution des domaines de bannières, télémétrie, mise à jour et distribution de la pile PDFCreator / PDF Architect.
+author: salvatrucha667
+date: 2026-12-12
+logsource:
+  product: windows
+  category: dns_query
+detection:
+  selection:
+    QueryName|endswith:
+      - 'pdfforge.org'
+      - 'pdfcreator.com'
+      - 'pdfarchitect.org'
+      - 'telemetry.avanquest.com'
+  condition: selection
+falsepositives:
+  - Consultation des sites de l'éditeur dans un navigateur
+level: informational
+---
+title: Bootstrapper PDFCreator Free - processus enfant inattendu
+id: 676d4006-677b-4e4a-a0ca-542278708612
+status: experimental
+description: Le bootstrapper lance un processus qui n'est ni le MSI, ni l'assistant d'imprimante, ni l'installeur Architect. Trace possible d'une bannière publicitaire exécutable lancée en administrateur.
+author: salvatrucha667
+date: 2026-12-12
+tags:
+  - attack.command-and-control
+  - attack.t1105
+logsource:
+  product: windows
+  category: process_creation
+detection:
+  selection:
+    ParentImage|endswith: '\PDFCreatorSetup.exe'
+  filter_installer:
+    Image|endswith:
+      - '\msiexec.exe'
+      - '\printerhelper.exe'
+      - '\conhost.exe'
+  filter_dotnet:
+    Image|contains: '\NDP4'
+  filter_architect:
+    CommandLine|contains: '/enable_automatic_updates='
+  condition: selection and not 1 of filter_*
+falsepositives:
+  - Nouveau composant légitime ajouté par l'éditeur dans une autre version
+level: medium

@@ -1,0 +1,2889 @@
+{
+  "type": "bundle",
+  "id": "bundle--f634af68-eff8-4057-89d3-ca7409f307ec",
+  "objects": [
+    {
+      "type": "marking-definition",
+      "spec_version": "2.1",
+      "id": "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487",
+      "created": "2022-10-01T00:00:00.000Z",
+      "name": "TLP:CLEAR",
+      "extensions": {
+        "extension-definition--60a3c5c5-0d10-413e-aab3-9e08dde9e88d": {
+          "extension_type": "property-extension",
+          "tlp_2_0": "clear"
+        }
+      }
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--cd3c85b1-f17e-476c-9ee0-31a709eede46",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "name": "RPT-2026-002 · Supply chain - installeur PDFCreator Free 6.3.1 trojanisé (RAT Python VmBaseTool), serveur pdfforge, 20-23/11/2026",
+      "report_types": [
+        "campaign",
+        "malware"
+      ],
+      "published": "2026-12-14T00:00:00Z",
+      "object_refs": [
+        "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+        "campaign--06e9a92e-e651-49af-9259-f0bb8cc30fef",
+        "malware--8931c984-f529-4ad2-84dd-9bf841e53674",
+        "infrastructure--5872e0e9-ec57-4207-aee0-02bc57a61b19",
+        "file--bf78c99a-ad92-5e6f-94ec-38f516b78a6a",
+        "file--1289abda-3471-5fdb-b9f4-36f7a86d76ee",
+        "malware-analysis--6331ef2c-d939-4c55-877d-abb4e6c55332",
+        "file--c1abfbf8-dd1b-5d4d-b7c7-784ec17b75bd",
+        "url--c6d4c0dd-5c34-5f4e-bb7a-1e211dc1ccea",
+        "domain-name--7d166903-93fc-50c0-86d0-ff02618be3b6",
+        "file--87a394ad-7df2-5f27-814f-044a6cd6eedd",
+        "file--21210cbb-44e3-510c-9a64-96ee1cc9f171",
+        "file--426566d4-383f-546f-a72f-9581aa86febb",
+        "file--994864d3-6c21-59c8-b54f-1123a4d381dd",
+        "process--291f7e73-9b38-49ba-828d-d4b2185f7686",
+        "process--c4ad73f3-cc76-43bc-a287-c9fd535de0db",
+        "process--d2e20a87-cfd8-4971-aad4-b4635cf400f7",
+        "process--64f42d77-0189-4a70-8884-afbf628d9c69",
+        "process--52bb15ed-9002-4ab7-a5b2-038d0686bca7",
+        "windows-registry-key--5b074a2a-9198-5b40-be7c-117498d2f1f3",
+        "windows-registry-key--cc7052ed-c3a6-5145-ac5d-be6c7b487d35",
+        "file--48423343-09c9-54aa-8afe-6705261db090",
+        "file--037e9296-1062-5f83-a8c4-d6005c313c68",
+        "file--d7cdefbd-4a63-5f25-abbd-59c0929c25f2",
+        "file--ef81c566-dd74-5d34-9865-bc0adbd62a5a",
+        "file--57bb95d7-df8a-5d5b-93cb-a0fc2c347d1d",
+        "file--8bc075bb-11a1-5e91-8878-574ba60731e7",
+        "file--889b1ecd-a3e2-5788-9003-23cc4c7d1e6e",
+        "file--1f3671bc-ae61-5a2d-969b-43de4142135f",
+        "file--9c005da6-b0ab-5939-bde5-378f4498f97c",
+        "file--0c467bf5-6e42-5926-a140-937cd5471964",
+        "url--907e55cc-ce20-5731-960f-522df6e91f8e",
+        "domain-name--4e5ece35-e3d0-5815-b14c-579d2e88ee44",
+        "indicator--74015720-f982-4013-a959-8ac0573410d0",
+        "indicator--dad1dc55-ddd7-40cd-ae6a-8a95ab0013f0",
+        "indicator--637aacb6-dd3a-42a9-babf-a7551343c00c",
+        "indicator--09c81e97-a641-4dde-b53a-a7e564a2bfa6",
+        "indicator--15796788-dceb-4297-b644-b78bd084926e",
+        "indicator--9a3e0286-3ae0-41e7-872d-1039e6d0d955",
+        "indicator--7e82c884-3bfb-49cb-b8e2-aec852c47d0c",
+        "indicator--e62df0cd-352f-4597-b59a-c64244e22861",
+        "indicator--57df9a64-6155-4e5f-9ba3-24202b6e0947",
+        "indicator--c254f917-2f5a-4ede-ad07-d902dd728582",
+        "indicator--2f30bb89-09c8-45b7-a865-777363638302",
+        "indicator--a0f3a8b8-1304-4199-a1a5-4603a49b3e88",
+        "indicator--4ecb2094-89d6-4c71-acd9-46b2641cada3",
+        "indicator--8f119d29-e0e2-4fa8-b4d0-81183bbacb37",
+        "indicator--7470c93c-ff5b-49e0-9012-1c406018225e",
+        "indicator--74dfe00b-9600-4f92-af2c-88cea0fb156d",
+        "indicator--9549e57b-e3c6-4464-93f6-e3d38dba0819",
+        "attack-pattern--bd369cd9-abb8-41ce-b5bb-fff23ee86c00",
+        "attack-pattern--232b7f21-adf9-4b42-b936-b9d6f7df856e",
+        "attack-pattern--cc3502b5-30cc-4473-ad48-42d51a6ef6d1",
+        "attack-pattern--005a06c6-14bf-4118-afa0-ebcd8aebb0c9",
+        "attack-pattern--c5087385-9b7c-4488-9923-d9e370bf08df",
+        "attack-pattern--120d5519-3098-4e1c-9191-2aa61232f073",
+        "attack-pattern--22905430-4901-4c2a-84f6-98243cb173f8",
+        "attack-pattern--0d91b3c0-5e50-47c3-949a-2a796f04d144",
+        "attack-pattern--d63a3fb8-9452-4e9d-a60a-54be68d5998c",
+        "attack-pattern--42e8de7b-37b2-4258-905a-6897815e58e0",
+        "attack-pattern--7bdca9d5-d500-4d7d-8c52-5fd47baf4c0c",
+        "attack-pattern--47f2d673-ca62-47e9-929b-1b0be9657611",
+        "attack-pattern--cba37adb-d6fb-4610-b069-dd04c0643384",
+        "attack-pattern--0259baeb-9f63-4c69-bf10-eb038c390688",
+        "attack-pattern--df8b2a25-8bdf-4856-953c-a04372b1c161",
+        "attack-pattern--24bfaeba-cb0d-4525-b3dc-507c77ecec41",
+        "attack-pattern--bf1b6176-597c-4600-bfcd-ac989670f96b",
+        "attack-pattern--57340c81-c025-4189-8fa0-fc7ede51bae4",
+        "attack-pattern--4fe28b27-b13c-453e-a386-c2ef362a573b",
+        "identity--c78cb6e5-0c4b-4611-8297-d1b8b55e40b5",
+        "relationship--2fb4cbdb-eab9-44b9-afcf-6a15a2b9afea",
+        "relationship--276f6c1d-de9d-4e0b-a00e-9c08102ecc56",
+        "relationship--9603b95a-b3e2-4e00-a77f-ebf804d2237b",
+        "relationship--76df8f2b-11fe-4f25-ad15-b4d258f94426",
+        "relationship--fbe90581-2c1c-4354-8b6c-23b62ff78d1d",
+        "relationship--f721b391-0e8e-4b0c-9112-e66b3e75306e",
+        "relationship--8a792ed4-2f70-45fb-bc97-d1f7db2a748b",
+        "relationship--dd529f36-fe30-4d65-b2b3-1628a8482deb",
+        "relationship--badfb7f2-5ab0-46be-85d0-25bf3418f8c6",
+        "relationship--02312951-b642-43cb-9a88-1031b095b241",
+        "relationship--663dd94c-9111-49b9-8762-57827dd6303a",
+        "relationship--60cbf075-8079-4551-83a1-5d514a8f54b5",
+        "relationship--149506a9-cb7c-4e97-9d3b-a6a412c44f9b",
+        "relationship--2f9a34c3-7cf1-4e97-899b-460572286a8f",
+        "relationship--c18754c1-6310-410e-a772-840f9fa17403",
+        "relationship--eaa98c47-a2b2-4947-ac35-5b1e1e46fc36",
+        "relationship--cc4fb8ed-b78d-4fc8-a7b1-191d954e8345",
+        "relationship--198c450e-95c0-4c9f-ac3b-98fa06c2a4e4",
+        "relationship--ca7020c5-030d-4ae3-84ee-0f8e2f5d60c0",
+        "relationship--b9d87c66-49ea-4cc9-b3b4-25a23aff114b",
+        "relationship--67959ffa-7385-4c7b-8053-b090b1e14ad3",
+        "relationship--6c053b3e-2389-4140-8b70-b49a9bf6680c",
+        "relationship--09bdc1ba-0fe7-42d6-9684-705e548fd9bb",
+        "relationship--2bfec37a-01d6-4769-974d-1d69683b525e",
+        "relationship--09fd31fb-3b40-4c82-ac29-90dd2afd7005",
+        "relationship--854ae547-aa69-4898-8cb6-724c26dabce3",
+        "relationship--bf9d6683-38a4-49a0-b394-c71c5340ec15",
+        "relationship--9d7233cd-67b0-4cbb-96bf-8967ef803d5e",
+        "relationship--056b1836-f7c2-4b8a-8e07-77e62ce4b68d",
+        "relationship--f02e0134-8ce2-470b-8ad0-68eb28e8a1a5",
+        "relationship--ffb09e95-571c-4b8c-a41e-87b8536bca2a",
+        "relationship--28093023-b60d-4c90-b0a5-a9e9d486e0fb",
+        "relationship--3e0cc0cc-0624-4083-9c9d-9916eb8836fa",
+        "relationship--01b5847e-6f4a-4774-b463-1dd702cf79ac",
+        "relationship--2b19bde0-b7bd-45f9-86a1-11b82093e08b",
+        "relationship--7f65de61-cb1b-48b5-8ecd-0b53829c0dbf",
+        "relationship--acdbd7cb-60b3-4c52-b4ca-8bed6d6764b1",
+        "relationship--578b6e95-c762-4fca-bff4-a76d04b4968e",
+        "relationship--1a78cb5b-c5ae-4644-9fca-04f5d3e968c6",
+        "relationship--363ce564-ba50-4d80-9955-f8cb85d80a50",
+        "relationship--75ed69bb-47ee-453f-bde0-0b21dc18942e",
+        "relationship--f8fbf1a7-ec87-4f2f-9b94-b727fee29d3c",
+        "relationship--a3f17882-ba3e-4387-ac19-822f332726f0",
+        "relationship--e229c458-7f4c-446f-a3ce-d2437cd23fa8",
+        "relationship--e129b896-1ab7-4f5c-8ad2-da95cfbcdeb5",
+        "relationship--73af3260-c2e0-4b2e-9c93-002d99328aa2",
+        "relationship--85388382-f35e-408b-975a-315d230cff97",
+        "relationship--3ae2e0d9-26f9-418e-b6a9-99ceb2c7669d",
+        "relationship--eee3fc33-d6f1-4db3-943f-774c94cec6a1",
+        "relationship--75879e8b-6cb4-4737-a59f-45281f254f9a",
+        "relationship--52cc1627-b3bd-4095-a392-051342c7926d",
+        "relationship--c684d69c-68df-4dbf-b2ce-5d2ec1eb63f8",
+        "relationship--2af945cd-632a-4f5a-8eff-dd58621489a7",
+        "relationship--351d65c7-316e-4560-a7aa-d735958a8546",
+        "relationship--aecc4f99-05db-4416-9580-9f4d6eb7a578",
+        "relationship--66f1dc76-cfb2-4850-99d4-a5b74a84023c",
+        "relationship--835664c6-4c86-44f5-aada-4a1989c328af",
+        "relationship--45254228-a3db-425f-aa0e-cb05b4aaba5c",
+        "relationship--0323e041-a223-4029-bea7-8bd69e8ba7e5",
+        "relationship--4e6c1a44-bf19-4970-b3f9-4c6456e637f4",
+        "relationship--8fcb6fcb-95db-461e-93ff-5cbf1bae2e2a",
+        "relationship--df813da2-f207-426b-8622-7ac7ed01d53a",
+        "relationship--0b883016-671e-451e-b260-889f32d792f3",
+        "relationship--238ffc7c-d69b-4c59-b936-5b7b1c2874ec",
+        "relationship--f5ae6d1c-04a3-45f7-9aed-cb8257523bd8",
+        "relationship--907531de-ffa4-4f22-b196-65f826807860",
+        "relationship--d934d318-dde9-43fa-96fa-3acab8e77004",
+        "relationship--d59ca0ae-acdb-4579-9634-25a95dc257d9",
+        "relationship--6c5564ce-d841-4875-9b80-4c1fe6c56372",
+        "relationship--cc6ff600-2210-4424-aa29-50da17ce64ab",
+        "relationship--087b6bcf-009e-48ff-8062-b836e44a851b",
+        "relationship--f36ecb34-6553-4052-b525-c8f41f51578d",
+        "relationship--c6da0d4b-e8b3-4d45-b9e0-46c670525fc8",
+        "relationship--9a9b0705-c75c-4f46-8b41-4b59487d432a",
+        "relationship--085e5783-be51-4f73-b0c5-11a795fd2670",
+        "relationship--403c3a9e-a864-4a49-b6d4-8568aa0369a6",
+        "relationship--052bd93d-42f5-466f-87e4-16590445df53",
+        "relationship--41e27f36-7ca8-4c18-bd6e-93b86d1a8b2b",
+        "relationship--a6b7e183-5607-4544-8a66-367416d68907",
+        "relationship--0339017e-6a75-4ee8-9121-c324fa9e23c2",
+        "relationship--73fb1a52-70f4-485c-a8d5-8a4289e21104",
+        "relationship--b133497e-a64c-4942-b749-5cad89f52825",
+        "relationship--1fae1308-497f-4711-8d83-181f520c02dd",
+        "relationship--3e525a82-0e5e-4a71-b284-cd7297e48ba4",
+        "relationship--224727b6-82a4-4d41-a270-f5bec6d4399c",
+        "relationship--0c1adc22-3992-4278-850a-5bb52844c450",
+        "relationship--989b98ad-2a0c-46d8-9e90-8cae0d0f06be",
+        "relationship--da23e04e-54ba-4aea-ad50-997f05abd4a2",
+        "relationship--409f027b-e6e9-406a-9ef7-4ab9f9a673e4",
+        "relationship--3b5a3467-3555-4b65-a3c1-1b8209637d93",
+        "relationship--f4e759a7-99f5-417f-a6a5-f057ee8f6582",
+        "relationship--5603fb34-9fc5-4f20-9abf-307c62ed60a1",
+        "relationship--2caff6b7-9809-414a-be77-981e1a6df1c3",
+        "relationship--c1aa7f6c-457c-43df-a32e-c3a85a9b1fb0",
+        "relationship--19cd7259-5ce8-4d20-a628-f7423ca93269",
+        "relationship--7a3926e1-202e-475b-85db-4a00b5ee7f6b",
+        "relationship--a31f7140-2841-4a44-8266-6e89e384ddf1",
+        "relationship--71af8002-d039-408f-ba7d-e181fdf36e39",
+        "relationship--c6124cb3-f76c-4c9a-8f0e-667c305f73c7",
+        "relationship--42d1a584-3029-4942-9235-5d257c87368e"
+      ],
+      "external_references": [
+        {
+          "source_name": "pdfforge security advisory, 2026-12-01",
+          "url": "https://www.pdfforge.org/_target/0efbf54449c487a71571c74cb788b13e1f4ec37a/advisory_notice_en.pdf"
+        },
+        {
+          "source_name": "winget-pkgs issue: trojanized 6.3.1, 2026-11-25",
+          "url": "https://github.com/microsoft/winget-pkgs/issues/489061"
+        },
+        {
+          "source_name": "Technical analysis, 2026-11-29",
+          "url": "https://github.com/NaturalWalker/naturalwalker.github.io/blob/main/_posts/2026-11-30-trojanized-pdfcreator-vmbasetool-rat.md"
+        },
+        {
+          "source_name": "Tarrask: hidden scheduled task technique (Microsoft)",
+          "url": "https://www.microsoft.com/en-us/security/blog/2022/04/12/tarrask-malware-uses-scheduled-tasks-for-defense-evasion/"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "identity",
+      "spec_version": "2.1",
+      "id": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "name": "salvatrucha667",
+      "identity_class": "individual"
+    },
+    {
+      "type": "campaign",
+      "spec_version": "2.1",
+      "id": "campaign--06e9a92e-e651-49af-9259-f0bb8cc30fef",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "name": "PDFCreator 6.3.1 supply chain compromise",
+      "description": "Installeur PDFCreator Free 6.3.1 remplacé sur le serveur de téléchargement de pdfforge.",
+      "first_seen": "2026-11-20T06:47:00Z",
+      "last_seen": "2026-11-23T17:41:00Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "malware",
+      "spec_version": "2.1",
+      "id": "malware--8931c984-f529-4ad2-84dd-9bf841e53674",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "name": "VmBaseTool",
+      "description": "RAT Python (winwheel 5.17.6).\n- 123qweQWE : gadget.7z password: YARA / Sigma pivot [ART]\n- 20262e6e1ab73a32c9ada16569ea262b : RAT VKEY (auth secret) [ART]\n- 58f62994e4738cd5134268acfe5dc4f8 : RAT ENCRYPT_SALT [ART]\n- a8225cdafa9276a937057488167b36d2 : AES key = MD5(SALT): decrypts C2 traffic [ART]\n- VmBaseToolPriveScreen : Overlay window class: EDR hunting [ART]",
+      "malware_types": [
+        "remote-access-trojan"
+      ],
+      "is_family": true,
+      "aliases": [
+        "winwheel"
+      ],
+      "implementation_languages": [
+        "python"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "infrastructure",
+      "spec_version": "2.1",
+      "id": "infrastructure--5872e0e9-ec57-4207-aee0-02bc57a61b19",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "name": "VmBaseTool C2 (CloudFront)",
+      "infrastructure_types": [
+        "command-and-control"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "file",
+      "spec_version": "2.1",
+      "id": "file--bf78c99a-ad92-5e6f-94ec-38f516b78a6a",
+      "hashes": {
+        "MD5": "f3ff40058b01ff3da48198dd12ff80e6",
+        "SHA-1": "1dca0dde0bcd4a9b8f7406ef965536519740519b",
+        "SHA-256": "8087115e9491a22b4a40826943d94fb0aeedbcf28adaca15551f795f70cd538b"
+      },
+      "name": "PDFCreatorSetup.exe",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "x_comment": "Malicious .NET bootstrapper: runs real setup, extracts gadget.7z, launches zippal [ART]"
+    },
+    {
+      "type": "file",
+      "spec_version": "2.1",
+      "id": "file--1289abda-3471-5fdb-b9f4-36f7a86d76ee",
+      "hashes": {
+        "MD5": "7e4bb886a6c5875c729007d05bf514a0",
+        "SHA-1": "278988c7bcf6b233034041db9fb0db91b7683f0a",
+        "SHA-256": "53366338d258b8538ec1e7c673655de7ef11e73de5053d1173e217a00351ff27"
+      },
+      "size": 200475029,
+      "name": "PDFCreator-6_3_1_85776-Setup.exe",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "x_comment": "Trojanized installer (unsigned burn bundle) served by vendor site 20-23 Nov 2026 [ADV]"
+    },
+    {
+      "type": "malware-analysis",
+      "spec_version": "2.1",
+      "id": "malware-analysis--6331ef2c-d939-4c55-877d-abb4e6c55332",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "product": "virustotal",
+      "submitted": "2026-11-21T16:16:26Z",
+      "result": "malicious",
+      "sample_ref": "file--1289abda-3471-5fdb-b9f4-36f7a86d76ee",
+      "external_references": [
+        {
+          "source_name": "VirusTotal",
+          "url": "https://www.virustotal.com/gui/file/53366338d258b8538ec1e7c673655de7ef11e73de5053d1173e217a00351ff27/relations"
+        }
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "file",
+      "spec_version": "2.1",
+      "id": "file--c1abfbf8-dd1b-5d4d-b7c7-784ec17b75bd",
+      "hashes": {
+        "MD5": "9ac6adc1dc4be8444cf59d2f85196dda",
+        "SHA-1": "6d9a8488b2536840d8fd6c35ada185cd0b976f6f",
+        "SHA-256": "a0d647b710220d125ab6c93f8844c5d318c5dbda9e2aef7a47afba8bab747cc1"
+      },
+      "name": "gadget.7z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "x_comment": "Encrypted payload archive: embedded Python 3.9 + RAT [ART]"
+    },
+    {
+      "type": "url",
+      "spec_version": "2.1",
+      "id": "url--c6d4c0dd-5c34-5f4e-bb7a-1e211dc1ccea",
+      "value": "wss://d137ukgg9ynlmn.cloudfront.net/api/git",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "x_comment": "VmBaseTool C2 behind CloudFront (WebSocket, AES-256-GCM) [ART]"
+    },
+    {
+      "type": "domain-name",
+      "spec_version": "2.1",
+      "id": "domain-name--7d166903-93fc-50c0-86d0-ff02618be3b6",
+      "value": "d137ukgg9ynlmn.cloudfront.net",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "file",
+      "spec_version": "2.1",
+      "id": "file--87a394ad-7df2-5f27-814f-044a6cd6eedd",
+      "hashes": {
+        "MD5": "b6d5860f368b28caa9dd14a51666a5cd",
+        "SHA-1": "db96d4b476005a684f4a10480c722b3d89dde8a5",
+        "SHA-256": "e2ca3ec168ae9c0b4115cd4fe220145ea9b2dc4b6fc79d765e91f415b34d00de"
+      },
+      "name": "7z.exe",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "x_comment": "Legitimate 7-Zip dropped to %TEMP% to unpack gadget.7z [ART]"
+    },
+    {
+      "type": "file",
+      "spec_version": "2.1",
+      "id": "file--21210cbb-44e3-510c-9a64-96ee1cc9f171",
+      "hashes": {
+        "SHA-256": "25e58961e194296c993140820507ac4d31fe2bd169c7a043630349416679c2eb"
+      },
+      "name": "client.py",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "x_comment": "VmBaseTool RAT (winwheel 5.17.6) [ART]",
+      "x_path": "C:\\Program Files\\PDFCreator\\python\\winwheel\\client.py"
+    },
+    {
+      "type": "file",
+      "spec_version": "2.1",
+      "id": "file--426566d4-383f-546f-a72f-9581aa86febb",
+      "name": "pdfcreator_postinstall.log",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "x_comment": "Log written by the bootstrapper after setup [ADV]",
+      "x_path": "%TEMP%\\pdfcreator_postinstall.log"
+    },
+    {
+      "type": "file",
+      "spec_version": "2.1",
+      "id": "file--994864d3-6c21-59c8-b54f-1123a4d381dd",
+      "hashes": {
+        "MD5": "8afdbec23703ffef1fbb73126f15aae1",
+        "SHA-1": "0a052155cc698842201dcf3c95844d26289ad7b5",
+        "SHA-256": "a063baf05003061242ee7ac8fb55eb1f9f01307273d9c1bcedd642bd46d1d71f"
+      },
+      "name": "PDFCreatorSetup.real.exe",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "x_comment": "Legitimate setup renamed, run as decoy [ART]"
+    },
+    {
+      "type": "process",
+      "spec_version": "2.1",
+      "id": "process--291f7e73-9b38-49ba-828d-d4b2185f7686",
+      "command_line": "7z.exe x gadget.7z -o<InstallDir> -p123qweQWE -y",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "x_comment": "Hidden extraction of gadget.7z into PDFCreator\\python, hardcoded password [ART]"
+    },
+    {
+      "type": "process",
+      "spec_version": "2.1",
+      "id": "process--c4ad73f3-cc76-43bc-a287-c9fd535de0db",
+      "command_line": "C:\\Program Files\\PDFCreator\\python\\pythonw.exe -m zippal",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "x_comment": "Stage 2 zippal: UAC bypass via CMSTPLUA/ICMLuaUtil, PEB masquerades as explorer.exe [ART][ADV]"
+    },
+    {
+      "type": "process",
+      "spec_version": "2.1",
+      "id": "process--d2e20a87-cfd8-4971-aad4-b4635cf400f7",
+      "command_line": "pythonw.exe -m pytorch_rua",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "x_comment": "Stage 3 pytorch_rua: creates hidden task (Tarrask-style), then wipes its traces [ART][ADV]"
+    },
+    {
+      "type": "process",
+      "spec_version": "2.1",
+      "id": "process--64f42d77-0189-4a70-8884-afbf628d9c69",
+      "command_line": "pythonw.exe -u -",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "x_comment": "RAT command plugin.exec: Python code fed through stdin, runs in memory [ART]"
+    },
+    {
+      "type": "process",
+      "spec_version": "2.1",
+      "id": "process--52bb15ed-9002-4ab7-a5b2-038d0686bca7",
+      "command_line": "pythonw.exe -m privescreen --duration N --uiaccess",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "x_comment": "Black-screen overlay hiding operator activity; window class VmBaseToolPriveScreen [ART]"
+    },
+    {
+      "type": "windows-registry-key",
+      "spec_version": "2.1",
+      "id": "windows-registry-key--5b074a2a-9198-5b40-be7c-117498d2f1f3",
+      "key": "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Schedule\\TaskCache\\Tree\\DefualtAutoUpdateForWindows",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "x_comment": "Persistence: hidden task, every minute (PT1M), runs pythonw.exe without args; survives uninstall [ADV]"
+    },
+    {
+      "type": "windows-registry-key",
+      "spec_version": "2.1",
+      "id": "windows-registry-key--cc7052ed-c3a6-5145-ac5d-be6c7b487d35",
+      "key": "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Schedule\\TaskCache\\Tree\\GoogleCacheClearServices",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "x_comment": "Transient SYSTEM task: deletes SD value and task XML, then itself [ART]"
+    },
+    {
+      "type": "file",
+      "spec_version": "2.1",
+      "id": "file--48423343-09c9-54aa-8afe-6705261db090",
+      "hashes": {
+        "SHA-256": "93b5bf4826782d8973f4faad5a8574fd53a6bd03d143a93a17cbeae11d055f65"
+      },
+      "name": "__init__.py",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "x_comment": "zippal entry module (UAC bypass) [ART]",
+      "x_path": "C:\\Program Files\\PDFCreator\\python\\Lib\\site-packages\\zippal\\__init__.py"
+    },
+    {
+      "type": "file",
+      "spec_version": "2.1",
+      "id": "file--037e9296-1062-5f83-a8c4-d6005c313c68",
+      "hashes": {
+        "SHA-256": "dc7abf50885ff32ae657a51ecb25c3e0034b558f0713cfe531558f583c09140d"
+      },
+      "name": "eve.py",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "x_comment": "UAC bypass via CMSTPLUA [ART]",
+      "x_path": "C:\\Program Files\\PDFCreator\\python\\Lib\\site-packages\\zippal\\eve.py"
+    },
+    {
+      "type": "file",
+      "spec_version": "2.1",
+      "id": "file--d7cdefbd-4a63-5f25-abbd-59c0929c25f2",
+      "hashes": {
+        "SHA-256": "16ec05399ccae92ff77cf2078237f9aafb8534d6bb71f8eb94938f456d137765"
+      },
+      "name": "eve-2.py",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "x_comment": "UAC bypass via elevated task SysUpd_tmp_task_add [ART]",
+      "x_path": "C:\\Program Files\\PDFCreator\\python\\Lib\\site-packages\\zippal\\eve-2.py"
+    },
+    {
+      "type": "file",
+      "spec_version": "2.1",
+      "id": "file--ef81c566-dd74-5d34-9865-bc0adbd62a5a",
+      "hashes": {
+        "SHA-256": "c694030714030fd9200b34a439bcb45a20a0d44f9054dde56e49013d6e404522"
+      },
+      "name": "__init__.py",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "x_comment": "Persistence module (hidden task) [ART]",
+      "x_path": "C:\\Program Files\\PDFCreator\\python\\Lib\\site-packages\\pytorch_rua\\__init__.py"
+    },
+    {
+      "type": "file",
+      "spec_version": "2.1",
+      "id": "file--57bb95d7-df8a-5d5b-93cb-a0fc2c347d1d",
+      "hashes": {
+        "SHA-256": "ebb8d3ae1e08c342701ff1339fd2be580168dba1ac300b39a01ff289997523e1"
+      },
+      "name": "sitecustomize.pyc",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "x_comment": "Auto-loads the RAT at every interpreter start [ART]",
+      "x_path": "C:\\Program Files\\PDFCreator\\python\\Lib\\site-packages\\sitecustomize.pyc"
+    },
+    {
+      "type": "file",
+      "spec_version": "2.1",
+      "id": "file--8bc075bb-11a1-5e91-8878-574ba60731e7",
+      "hashes": {
+        "SHA-256": "8f0e358b7818270be10a1a2ad8e39845bc5b6bab1a880e4200628ad915a91989"
+      },
+      "name": "__init__.pyc",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "x_comment": "Overlay module [ART]",
+      "x_path": "C:\\Program Files\\PDFCreator\\python\\Lib\\site-packages\\privescreen\\__init__.pyc"
+    },
+    {
+      "type": "file",
+      "spec_version": "2.1",
+      "id": "file--889b1ecd-a3e2-5788-9003-23cc4c7d1e6e",
+      "hashes": {
+        "SHA-256": "22877cae1d311d4c3a764a8a88dfea84edd5000d49f816a26515ccd29a728751"
+      },
+      "name": "__main__.pyc",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "x_comment": "Overlay entry point [ART]",
+      "x_path": "C:\\Program Files\\PDFCreator\\python\\Lib\\site-packages\\privescreen\\__main__.pyc"
+    },
+    {
+      "type": "file",
+      "spec_version": "2.1",
+      "id": "file--1f3671bc-ae61-5a2d-969b-43de4142135f",
+      "hashes": {
+        "SHA-256": "be50a4ec0a650a6d341e510b4a3beff765ad8481985f5651b15db67b4f112714"
+      },
+      "name": "_win32.pyc",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "x_comment": "Overlay Win32 calls [ART]",
+      "x_path": "C:\\Program Files\\PDFCreator\\python\\Lib\\site-packages\\privescreen\\_win32.pyc"
+    },
+    {
+      "type": "file",
+      "spec_version": "2.1",
+      "id": "file--9c005da6-b0ab-5939-bde5-378f4498f97c",
+      "hashes": {
+        "SHA-256": "d3fe0f81bb49808870a0450179b302a01fa59479841f48d0f6cf2863b801afb3"
+      },
+      "name": "manager.pyc",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "x_comment": "Screen streaming (30 fps) and tunnels [ART]",
+      "x_path": "C:\\Program Files\\PDFCreator\\python\\Lib\\site-packages\\pystreams\\manager.pyc"
+    },
+    {
+      "type": "file",
+      "spec_version": "2.1",
+      "id": "file--0c467bf5-6e42-5926-a140-937cd5471964",
+      "hashes": {
+        "SHA-256": "8423065b80292bf8beed8be9ca260f2072a4887c7de151a3a3262b146e890be6"
+      },
+      "size": 154320024,
+      "name": "PDFCreator-6_3_1-Setup.exe",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "x_comment": "KNOWN GOOD: genuine signed 6.3.1 installer, reference for comparison [ADV]"
+    },
+    {
+      "type": "url",
+      "spec_version": "2.1",
+      "id": "url--907e55cc-ce20-5731-960f-522df6e91f8e",
+      "value": "https://download.pdfforge.org/download/pdfcreator/6.3.1/PDFCreator-6_3_1-Setup.exe",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "x_comment": "Official download URL; vendor server compromised, served trojanized build 20-23 Nov 2026 [ADV][WG]"
+    },
+    {
+      "type": "domain-name",
+      "spec_version": "2.1",
+      "id": "domain-name--4e5ece35-e3d0-5815-b14c-579d2e88ee44",
+      "value": "download.pdfforge.org",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--74015720-f982-4013-a959-8ac0573410d0",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "name": "PDFCreatorSetup.exe",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[file:hashes.'SHA-256' = '8087115e9491a22b4a40826943d94fb0aeedbcf28adaca15551f795f70cd538b']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "valid_from": "2026-11-20T06:47:00Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dad1dc55-ddd7-40cd-ae6a-8a95ab0013f0",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "name": "PDFCreator-6_3_1_85776-Setup.exe",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[file:hashes.'SHA-256' = '53366338d258b8538ec1e7c673655de7ef11e73de5053d1173e217a00351ff27']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "valid_from": "2026-11-20T06:47:00Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--637aacb6-dd3a-42a9-babf-a7551343c00c",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "name": "gadget.7z",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[file:hashes.'SHA-256' = 'a0d647b710220d125ab6c93f8844c5d318c5dbda9e2aef7a47afba8bab747cc1']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "valid_from": "2026-11-20T06:47:00Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--09c81e97-a641-4dde-b53a-a7e564a2bfa6",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "name": "d137ukgg9ynlmn.cloudfront.net",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[domain-name:value = 'd137ukgg9ynlmn.cloudfront.net']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "valid_from": "2026-11-20T06:47:00Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--15796788-dceb-4297-b644-b78bd084926e",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "name": "wss://d137ukgg9ynlmn.cloudfront.net/api/git",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[url:value = 'wss://d137ukgg9ynlmn.cloudfront.net/api/git']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "valid_from": "2026-11-20T06:47:00Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9a3e0286-3ae0-41e7-872d-1039e6d0d955",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "name": "python\\winwheel\\client.py",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[file:hashes.'SHA-256' = '25e58961e194296c993140820507ac4d31fe2bd169c7a043630349416679c2eb']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "valid_from": "2026-11-20T06:47:00Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7e82c884-3bfb-49cb-b8e2-aec852c47d0c",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "name": "DefualtAutoUpdateForWindows",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[windows-registry-key:key = 'HKEY_LOCAL_MACHINE\\\\SOFTWARE\\\\Microsoft\\\\Windows NT\\\\CurrentVersion\\\\Schedule\\\\TaskCache\\\\Tree\\\\DefualtAutoUpdateForWindows']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "valid_from": "2026-11-20T06:47:00Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e62df0cd-352f-4597-b59a-c64244e22861",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "name": "GoogleCacheClearServices",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[windows-registry-key:key = 'HKEY_LOCAL_MACHINE\\\\SOFTWARE\\\\Microsoft\\\\Windows NT\\\\CurrentVersion\\\\Schedule\\\\TaskCache\\\\Tree\\\\GoogleCacheClearServices']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "valid_from": "2026-11-20T06:47:00Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--57df9a64-6155-4e5f-9ba3-24202b6e0947",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "name": "python\\Lib\\site-packages\\zippal\\__init__.py",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[file:hashes.'SHA-256' = '93b5bf4826782d8973f4faad5a8574fd53a6bd03d143a93a17cbeae11d055f65']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "valid_from": "2026-11-20T06:47:00Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c254f917-2f5a-4ede-ad07-d902dd728582",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "name": "python\\Lib\\site-packages\\zippal\\eve.py",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[file:hashes.'SHA-256' = 'dc7abf50885ff32ae657a51ecb25c3e0034b558f0713cfe531558f583c09140d']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "valid_from": "2026-11-20T06:47:00Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2f30bb89-09c8-45b7-a865-777363638302",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "name": "python\\Lib\\site-packages\\zippal\\eve-2.py",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[file:hashes.'SHA-256' = '16ec05399ccae92ff77cf2078237f9aafb8534d6bb71f8eb94938f456d137765']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "valid_from": "2026-11-20T06:47:00Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a0f3a8b8-1304-4199-a1a5-4603a49b3e88",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "name": "python\\Lib\\site-packages\\pytorch_rua\\__init__.py",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[file:hashes.'SHA-256' = 'c694030714030fd9200b34a439bcb45a20a0d44f9054dde56e49013d6e404522']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "valid_from": "2026-11-20T06:47:00Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4ecb2094-89d6-4c71-acd9-46b2641cada3",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "name": "python\\Lib\\site-packages\\sitecustomize.pyc",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[file:hashes.'SHA-256' = 'ebb8d3ae1e08c342701ff1339fd2be580168dba1ac300b39a01ff289997523e1']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "valid_from": "2026-11-20T06:47:00Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8f119d29-e0e2-4fa8-b4d0-81183bbacb37",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "name": "python\\Lib\\site-packages\\privescreen\\__init__.pyc",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[file:hashes.'SHA-256' = '8f0e358b7818270be10a1a2ad8e39845bc5b6bab1a880e4200628ad915a91989']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "valid_from": "2026-11-20T06:47:00Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7470c93c-ff5b-49e0-9012-1c406018225e",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "name": "python\\Lib\\site-packages\\privescreen\\__main__.pyc",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[file:hashes.'SHA-256' = '22877cae1d311d4c3a764a8a88dfea84edd5000d49f816a26515ccd29a728751']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "valid_from": "2026-11-20T06:47:00Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--74dfe00b-9600-4f92-af2c-88cea0fb156d",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "name": "python\\Lib\\site-packages\\privescreen\\_win32.pyc",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[file:hashes.'SHA-256' = 'be50a4ec0a650a6d341e510b4a3beff765ad8481985f5651b15db67b4f112714']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "valid_from": "2026-11-20T06:47:00Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9549e57b-e3c6-4464-93f6-e3d38dba0819",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "name": "python\\Lib\\site-packages\\pystreams\\manager.pyc",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[file:hashes.'SHA-256' = 'd3fe0f81bb49808870a0450179b302a01fa59479841f48d0f6cf2863b801afb3']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "valid_from": "2026-11-20T06:47:00Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--bd369cd9-abb8-41ce-b5bb-fff23ee86c00",
+      "created_by_ref": "identity--c78cb6e5-0c4b-4611-8297-d1b8b55e40b5",
+      "created": "2020-03-11T14:17:21.153Z",
+      "modified": "2025-10-24T17:49:18.341Z",
+      "name": "Compromise Software Supply Chain",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "initial-access"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "url": "https://attack.mitre.org/techniques/T1195/002",
+          "external_id": "T1195.002"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--232b7f21-adf9-4b42-b936-b9d6f7df856e",
+      "created_by_ref": "identity--c78cb6e5-0c4b-4611-8297-d1b8b55e40b5",
+      "created": "2020-03-11T14:49:36.954Z",
+      "modified": "2026-05-12T15:12:00.623Z",
+      "name": "Malicious File",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "execution"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "url": "https://attack.mitre.org/techniques/T1204/002",
+          "external_id": "T1204.002"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--cc3502b5-30cc-4473-ad48-42d51a6ef6d1",
+      "created_by_ref": "identity--c78cb6e5-0c4b-4611-8297-d1b8b55e40b5",
+      "created": "2020-03-09T14:38:24.334Z",
+      "modified": "2026-05-12T15:12:00.716Z",
+      "name": "Python",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "execution"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "url": "https://attack.mitre.org/techniques/T1059/006",
+          "external_id": "T1059.006"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--005a06c6-14bf-4118-afa0-ebcd8aebb0c9",
+      "created_by_ref": "identity--c78cb6e5-0c4b-4611-8297-d1b8b55e40b5",
+      "created": "2019-11-27T14:58:00.429Z",
+      "modified": "2026-05-12T15:12:00.618Z",
+      "name": "Scheduled Task",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "execution"
+        },
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "persistence"
+        },
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "privilege-escalation"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "url": "https://attack.mitre.org/techniques/T1053/005",
+          "external_id": "T1053.005"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--c5087385-9b7c-4488-9923-d9e370bf08df",
+      "created_by_ref": "identity--c78cb6e5-0c4b-4611-8297-d1b8b55e40b5",
+      "created": "2025-05-22T19:20:46.740Z",
+      "modified": "2025-10-21T02:35:20.850Z",
+      "name": "Python Startup Hooks",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "persistence"
+        },
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "privilege-escalation"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "url": "https://attack.mitre.org/techniques/T1546/018",
+          "external_id": "T1546.018"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--120d5519-3098-4e1c-9191-2aa61232f073",
+      "created_by_ref": "identity--c78cb6e5-0c4b-4611-8297-d1b8b55e40b5",
+      "created": "2020-01-30T14:24:34.977Z",
+      "modified": "2026-11-04T03:25:01.529Z",
+      "name": "Bypass User Account Control",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "privilege-escalation"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "url": "https://attack.mitre.org/techniques/T1548/002",
+          "external_id": "T1548.002"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--22905430-4901-4c2a-84f6-98243cb173f8",
+      "created_by_ref": "identity--c78cb6e5-0c4b-4611-8297-d1b8b55e40b5",
+      "created": "2020-02-26T17:41:25.933Z",
+      "modified": "2026-05-12T15:12:00.623Z",
+      "name": "Hide Artifacts",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "stealth"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "url": "https://attack.mitre.org/techniques/T1564",
+          "external_id": "T1564"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--0d91b3c0-5e50-47c3-949a-2a796f04d144",
+      "created_by_ref": "identity--c78cb6e5-0c4b-4611-8297-d1b8b55e40b5",
+      "created": "2024-03-29T12:38:17.135Z",
+      "modified": "2026-09-11T19:42:10.060Z",
+      "name": "Encrypted/Encoded File",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "stealth"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "url": "https://attack.mitre.org/techniques/T1027/013",
+          "external_id": "T1027.013"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--d63a3fb8-9452-4e9d-a60a-54be68d5998c",
+      "created_by_ref": "identity--c78cb6e5-0c4b-4611-8297-d1b8b55e40b5",
+      "created": "2020-01-31T12:35:36.479Z",
+      "modified": "2026-09-11T19:53:31.010Z",
+      "name": "File Deletion",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "stealth"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "url": "https://attack.mitre.org/techniques/T1070/004",
+          "external_id": "T1070.004"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--42e8de7b-37b2-4258-905a-6897815e58e0",
+      "created_by_ref": "identity--c78cb6e5-0c4b-4611-8297-d1b8b55e40b5",
+      "created": "2017-05-31T21:30:38.511Z",
+      "modified": "2026-05-12T15:12:00.629Z",
+      "name": "Masquerading",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "stealth"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "url": "https://attack.mitre.org/techniques/T1036",
+          "external_id": "T1036"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--7bdca9d5-d500-4d7d-8c52-5fd47baf4c0c",
+      "created_by_ref": "identity--c78cb6e5-0c4b-4611-8297-d1b8b55e40b5",
+      "created": "2020-02-10T20:30:07.426Z",
+      "modified": "2026-05-12T15:12:00.644Z",
+      "name": "Masquerade Task or Service",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "stealth"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "url": "https://attack.mitre.org/techniques/T1036/004",
+          "external_id": "T1036.004"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--47f2d673-ca62-47e9-929b-1b0be9657611",
+      "created_by_ref": "identity--c78cb6e5-0c4b-4611-8297-d1b8b55e40b5",
+      "created": "2020-01-31T12:42:44.103Z",
+      "modified": "2026-05-12T15:12:00.630Z",
+      "name": "Timestomp",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "stealth"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "url": "https://attack.mitre.org/techniques/T1070/006",
+          "external_id": "T1070.006"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--cba37adb-d6fb-4610-b069-dd04c0643384",
+      "created_by_ref": "identity--c78cb6e5-0c4b-4611-8297-d1b8b55e40b5",
+      "created": "2020-02-21T21:16:18.066Z",
+      "modified": "2026-05-12T15:12:00.716Z",
+      "name": "Security Software Discovery",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "discovery"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "url": "https://attack.mitre.org/techniques/T1518/001",
+          "external_id": "T1518.001"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--0259baeb-9f63-4c69-bf10-eb038c390688",
+      "created_by_ref": "identity--c78cb6e5-0c4b-4611-8297-d1b8b55e40b5",
+      "created": "2017-05-31T21:31:25.060Z",
+      "modified": "2026-05-12T15:12:00.619Z",
+      "name": "Screen Capture",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "collection"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "url": "https://attack.mitre.org/techniques/T1113",
+          "external_id": "T1113"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--df8b2a25-8bdf-4856-953c-a04372b1c161",
+      "created_by_ref": "identity--c78cb6e5-0c4b-4611-8297-d1b8b55e40b5",
+      "created": "2020-03-15T16:13:46.151Z",
+      "modified": "2026-09-11T19:29:05.359Z",
+      "name": "Web Protocols",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "command-and-control"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "url": "https://attack.mitre.org/techniques/T1071/001",
+          "external_id": "T1071.001"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--24bfaeba-cb0d-4525-b3dc-507c77ecec41",
+      "created_by_ref": "identity--c78cb6e5-0c4b-4611-8297-d1b8b55e40b5",
+      "created": "2020-03-16T15:45:17.032Z",
+      "modified": "2026-09-02T20:07:39.622Z",
+      "name": "Symmetric Cryptography",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "command-and-control"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "url": "https://attack.mitre.org/techniques/T1573/001",
+          "external_id": "T1573.001"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--bf1b6176-597c-4600-bfcd-ac989670f96b",
+      "created_by_ref": "identity--c78cb6e5-0c4b-4611-8297-d1b8b55e40b5",
+      "created": "2020-03-09T15:04:32.767Z",
+      "modified": "2026-05-12T15:12:00.713Z",
+      "name": "Exfiltration to Cloud Storage",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "exfiltration"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "url": "https://attack.mitre.org/techniques/T1567/002",
+          "external_id": "T1567.002"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--57340c81-c025-4189-8fa0-fc7ede51bae4",
+      "created_by_ref": "identity--c78cb6e5-0c4b-4611-8297-d1b8b55e40b5",
+      "created": "2017-05-31T21:31:23.587Z",
+      "modified": "2026-09-11T19:48:51.536Z",
+      "name": "Modify Registry",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "defense-impairment"
+        },
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "persistence"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "url": "https://attack.mitre.org/techniques/T1112",
+          "external_id": "T1112"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--4fe28b27-b13c-453e-a386-c2ef362a573b",
+      "created_by_ref": "identity--c78cb6e5-0c4b-4611-8297-d1b8b55e40b5",
+      "created": "2020-03-15T16:03:39.082Z",
+      "modified": "2026-09-03T19:46:46.553Z",
+      "name": "Protocol Tunneling",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "command-and-control"
+        }
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "url": "https://attack.mitre.org/techniques/T1572",
+          "external_id": "T1572"
+        }
+      ]
+    },
+    {
+      "type": "identity",
+      "spec_version": "2.1",
+      "id": "identity--c78cb6e5-0c4b-4611-8297-d1b8b55e40b5",
+      "created": "2017-06-01T00:00:00.000Z",
+      "modified": "2026-05-12T16:33:30.227Z",
+      "name": "The MITRE Corporation",
+      "identity_class": "organization",
+      "object_marking_refs": [
+        "marking-definition--fa42a846-8d90-4e51-bc29-71d5b4802168"
+      ],
+      "x_mitre_attack_spec_version": "3.2.0"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--2fb4cbdb-eab9-44b9-afcf-6a15a2b9afea",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "uses",
+      "source_ref": "campaign--06e9a92e-e651-49af-9259-f0bb8cc30fef",
+      "target_ref": "malware--8931c984-f529-4ad2-84dd-9bf841e53674",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--276f6c1d-de9d-4e0b-a00e-9c08102ecc56",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "uses",
+      "source_ref": "campaign--06e9a92e-e651-49af-9259-f0bb8cc30fef",
+      "target_ref": "infrastructure--5872e0e9-ec57-4207-aee0-02bc57a61b19",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--9603b95a-b3e2-4e00-a77f-ebf804d2237b",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "beacons-to",
+      "source_ref": "malware--8931c984-f529-4ad2-84dd-9bf841e53674",
+      "target_ref": "infrastructure--5872e0e9-ec57-4207-aee0-02bc57a61b19",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--76df8f2b-11fe-4f25-ad15-b4d258f94426",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "related-to",
+      "description": "Domaine de l'URL",
+      "source_ref": "url--c6d4c0dd-5c34-5f4e-bb7a-1e211dc1ccea",
+      "target_ref": "domain-name--7d166903-93fc-50c0-86d0-ff02618be3b6",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--fbe90581-2c1c-4354-8b6c-23b62ff78d1d",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "consists-of",
+      "source_ref": "infrastructure--5872e0e9-ec57-4207-aee0-02bc57a61b19",
+      "target_ref": "url--c6d4c0dd-5c34-5f4e-bb7a-1e211dc1ccea",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--f721b391-0e8e-4b0c-9112-e66b3e75306e",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "consists-of",
+      "source_ref": "infrastructure--5872e0e9-ec57-4207-aee0-02bc57a61b19",
+      "target_ref": "domain-name--7d166903-93fc-50c0-86d0-ff02618be3b6",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--8a792ed4-2f70-45fb-bc97-d1f7db2a748b",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "related-to",
+      "description": "Domaine de l'URL",
+      "source_ref": "url--907e55cc-ce20-5731-960f-522df6e91f8e",
+      "target_ref": "domain-name--4e5ece35-e3d0-5815-b14c-579d2e88ee44",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--dd529f36-fe30-4d65-b2b3-1628a8482deb",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "drops",
+      "description": "launcher Log written post-install",
+      "source_ref": "file--bf78c99a-ad92-5e6f-94ec-38f516b78a6a",
+      "target_ref": "file--426566d4-383f-546f-a72f-9581aa86febb",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--badfb7f2-5ab0-46be-85d0-25bf3418f8c6",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "executes",
+      "description": "The launcher executes the actual setup",
+      "source_ref": "file--bf78c99a-ad92-5e6f-94ec-38f516b78a6a",
+      "target_ref": "file--994864d3-6c21-59c8-b54f-1123a4d381dd",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--02312951-b642-43cb-9a88-1031b095b241",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "executes",
+      "description": "Runs hidden 7z extraction after real setup [ART]",
+      "source_ref": "file--bf78c99a-ad92-5e6f-94ec-38f516b78a6a",
+      "target_ref": "process--291f7e73-9b38-49ba-828d-d4b2185f7686",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--663dd94c-9111-49b9-8762-57827dd6303a",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "executes",
+      "description": "Launches stage 2 [ART]",
+      "source_ref": "file--bf78c99a-ad92-5e6f-94ec-38f516b78a6a",
+      "target_ref": "process--c4ad73f3-cc76-43bc-a287-c9fd535de0db",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--60cbf075-8079-4551-83a1-5d514a8f54b5",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "drops",
+      "description": "extract and execute ",
+      "source_ref": "file--1289abda-3471-5fdb-b9f4-36f7a86d76ee",
+      "target_ref": "file--bf78c99a-ad92-5e6f-94ec-38f516b78a6a",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--149506a9-cb7c-4e97-9d3b-a6a412c44f9b",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "drops",
+      "description": "The installer contains/drops the actual, renamed setup file.",
+      "source_ref": "file--1289abda-3471-5fdb-b9f4-36f7a86d76ee",
+      "target_ref": "file--994864d3-6c21-59c8-b54f-1123a4d381dd",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--2f9a34c3-7cf1-4e97-899b-460572286a8f",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "analysed-with",
+      "description": "VirusTotal report",
+      "source_ref": "file--1289abda-3471-5fdb-b9f4-36f7a86d76ee",
+      "target_ref": "malware-analysis--6331ef2c-d939-4c55-877d-abb4e6c55332",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--c18754c1-6310-410e-a772-840f9fa17403",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "variant-of",
+      "description": "Trojanized variant of the genuine signed installer",
+      "source_ref": "file--1289abda-3471-5fdb-b9f4-36f7a86d76ee",
+      "target_ref": "file--0c467bf5-6e42-5926-a140-937cd5471964",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--eaa98c47-a2b2-4947-ac35-5b1e1e46fc36",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "downloaded-from",
+      "description": "Served during compromise window [ADV]",
+      "source_ref": "file--1289abda-3471-5fdb-b9f4-36f7a86d76ee",
+      "target_ref": "url--907e55cc-ce20-5731-960f-522df6e91f8e",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--cc4fb8ed-b78d-4fc8-a7b1-191d954e8345",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "drops",
+      "description": "7z.exe/7z.dll dropped to %TEMP% during install [ART]",
+      "source_ref": "file--1289abda-3471-5fdb-b9f4-36f7a86d76ee",
+      "target_ref": "file--87a394ad-7df2-5f27-814f-044a6cd6eedd",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--198c450e-95c0-4c9f-ac3b-98fa06c2a4e4",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "drops",
+      "description": "Archive shipped inside the installer [inferred]",
+      "source_ref": "file--1289abda-3471-5fdb-b9f4-36f7a86d76ee",
+      "target_ref": "file--c1abfbf8-dd1b-5d4d-b7c7-784ec17b75bd",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--ca7020c5-030d-4ae3-84ee-0f8e2f5d60c0",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "extracted-from",
+      "description": "7z.exe x gadget.7z -p123qweQWE",
+      "source_ref": "file--21210cbb-44e3-510c-9a64-96ee1cc9f171",
+      "target_ref": "file--c1abfbf8-dd1b-5d4d-b7c7-784ec17b75bd",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--b9d87c66-49ea-4cc9-b3b4-25a23aff114b",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "communicates-with",
+      "description": "WebSocket C2, AES-256-GCM static key [ART]",
+      "source_ref": "file--21210cbb-44e3-510c-9a64-96ee1cc9f171",
+      "target_ref": "url--c6d4c0dd-5c34-5f4e-bb7a-1e211dc1ccea",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--67959ffa-7385-4c7b-8053-b090b1e14ad3",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "executes",
+      "description": "plugin.exec command [ART]",
+      "source_ref": "file--21210cbb-44e3-510c-9a64-96ee1cc9f171",
+      "target_ref": "process--64f42d77-0189-4a70-8884-afbf628d9c69",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--6c053b3e-2389-4140-8b70-b49a9bf6680c",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "executes",
+      "description": "Black-screen overlay [ART]",
+      "source_ref": "file--21210cbb-44e3-510c-9a64-96ee1cc9f171",
+      "target_ref": "process--52bb15ed-9002-4ab7-a5b2-038d0686bca7",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--09bdc1ba-0fe7-42d6-9684-705e548fd9bb",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "related-to",
+      "description": "Streaming / tunnel helper [ART]",
+      "source_ref": "file--21210cbb-44e3-510c-9a64-96ee1cc9f171",
+      "target_ref": "file--9c005da6-b0ab-5939-bde5-378f4498f97c",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--2bfec37a-01d6-4769-974d-1d69683b525e",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "related-to",
+      "description": "Process image",
+      "source_ref": "process--291f7e73-9b38-49ba-828d-d4b2185f7686",
+      "target_ref": "file--87a394ad-7df2-5f27-814f-044a6cd6eedd",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--09fd31fb-3b40-4c82-ac29-90dd2afd7005",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "related-to",
+      "description": "Extracts archive into PDFCreator\\python [ART]",
+      "source_ref": "process--291f7e73-9b38-49ba-828d-d4b2185f7686",
+      "target_ref": "file--c1abfbf8-dd1b-5d4d-b7c7-784ec17b75bd",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--854ae547-aa69-4898-8cb6-724c26dabce3",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "executes",
+      "description": "Runs zippal module",
+      "source_ref": "process--c4ad73f3-cc76-43bc-a287-c9fd535de0db",
+      "target_ref": "file--48423343-09c9-54aa-8afe-6705261db090",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--bf9d6683-38a4-49a0-b394-c71c5340ec15",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "executes",
+      "description": "Runs pytorch_rua module",
+      "source_ref": "process--d2e20a87-cfd8-4971-aad4-b4635cf400f7",
+      "target_ref": "file--ef81c566-dd74-5d34-9865-bc0adbd62a5a",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--9d7233cd-67b0-4cbb-96bf-8967ef803d5e",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "creates",
+      "description": "Creates hidden persistence task [ART][ADV]",
+      "source_ref": "process--d2e20a87-cfd8-4971-aad4-b4635cf400f7",
+      "target_ref": "windows-registry-key--5b074a2a-9198-5b40-be7c-117498d2f1f3",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--056b1836-f7c2-4b8a-8e07-77e62ce4b68d",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "creates",
+      "description": "Creates cleanup task [ART]",
+      "source_ref": "process--d2e20a87-cfd8-4971-aad4-b4635cf400f7",
+      "target_ref": "windows-registry-key--cc7052ed-c3a6-5145-ac5d-be6c7b487d35",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--f02e0134-8ce2-470b-8ad0-68eb28e8a1a5",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "executes",
+      "description": "Runs privescreen module",
+      "source_ref": "process--52bb15ed-9002-4ab7-a5b2-038d0686bca7",
+      "target_ref": "file--889b1ecd-a3e2-5788-9003-23cc4c7d1e6e",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--ffb09e95-571c-4b8c-a41e-87b8536bca2a",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "related-to",
+      "description": "Task runs pythonw.exe; sitecustomize auto-loads the RAT [ART]",
+      "source_ref": "windows-registry-key--5b074a2a-9198-5b40-be7c-117498d2f1f3",
+      "target_ref": "file--57bb95d7-df8a-5d5b-93cb-a0fc2c347d1d",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--28093023-b60d-4c90-b0a5-a9e9d486e0fb",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "related-to",
+      "description": "Same package zippal",
+      "source_ref": "file--48423343-09c9-54aa-8afe-6705261db090",
+      "target_ref": "file--037e9296-1062-5f83-a8c4-d6005c313c68",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--3e0cc0cc-0624-4083-9c9d-9916eb8836fa",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "related-to",
+      "description": "Same package zippal",
+      "source_ref": "file--48423343-09c9-54aa-8afe-6705261db090",
+      "target_ref": "file--d7cdefbd-4a63-5f25-abbd-59c0929c25f2",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--01b5847e-6f4a-4774-b463-1dd702cf79ac",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "extracted-from",
+      "description": "Extracted from gadget.7z [ART]",
+      "source_ref": "file--48423343-09c9-54aa-8afe-6705261db090",
+      "target_ref": "file--c1abfbf8-dd1b-5d4d-b7c7-784ec17b75bd",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--2b19bde0-b7bd-45f9-86a1-11b82093e08b",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "extracted-from",
+      "description": "Extracted from gadget.7z [ART]",
+      "source_ref": "file--037e9296-1062-5f83-a8c4-d6005c313c68",
+      "target_ref": "file--c1abfbf8-dd1b-5d4d-b7c7-784ec17b75bd",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--7f65de61-cb1b-48b5-8ecd-0b53829c0dbf",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "executes",
+      "description": "Through elevated task SysUpd_tmp_task_add [ART]",
+      "source_ref": "file--d7cdefbd-4a63-5f25-abbd-59c0929c25f2",
+      "target_ref": "process--d2e20a87-cfd8-4971-aad4-b4635cf400f7",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--acdbd7cb-60b3-4c52-b4ca-8bed6d6764b1",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "extracted-from",
+      "description": "Extracted from gadget.7z [ART]",
+      "source_ref": "file--d7cdefbd-4a63-5f25-abbd-59c0929c25f2",
+      "target_ref": "file--c1abfbf8-dd1b-5d4d-b7c7-784ec17b75bd",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--578b6e95-c762-4fca-bff4-a76d04b4968e",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "extracted-from",
+      "description": "Extracted from gadget.7z [ART]",
+      "source_ref": "file--ef81c566-dd74-5d34-9865-bc0adbd62a5a",
+      "target_ref": "file--c1abfbf8-dd1b-5d4d-b7c7-784ec17b75bd",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--1a78cb5b-c5ae-4644-9fca-04f5d3e968c6",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "executes",
+      "description": "Starts winwheel client [ART]",
+      "source_ref": "file--57bb95d7-df8a-5d5b-93cb-a0fc2c347d1d",
+      "target_ref": "file--21210cbb-44e3-510c-9a64-96ee1cc9f171",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--363ce564-ba50-4d80-9955-f8cb85d80a50",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "extracted-from",
+      "description": "Extracted from gadget.7z [ART]",
+      "source_ref": "file--57bb95d7-df8a-5d5b-93cb-a0fc2c347d1d",
+      "target_ref": "file--c1abfbf8-dd1b-5d4d-b7c7-784ec17b75bd",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--75ed69bb-47ee-453f-bde0-0b21dc18942e",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "extracted-from",
+      "description": "Extracted from gadget.7z [ART]",
+      "source_ref": "file--8bc075bb-11a1-5e91-8878-574ba60731e7",
+      "target_ref": "file--c1abfbf8-dd1b-5d4d-b7c7-784ec17b75bd",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--f8fbf1a7-ec87-4f2f-9b94-b727fee29d3c",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "related-to",
+      "description": "Same package privescreen",
+      "source_ref": "file--889b1ecd-a3e2-5788-9003-23cc4c7d1e6e",
+      "target_ref": "file--8bc075bb-11a1-5e91-8878-574ba60731e7",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a3f17882-ba3e-4387-ac19-822f332726f0",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "related-to",
+      "description": "Same package privescreen",
+      "source_ref": "file--889b1ecd-a3e2-5788-9003-23cc4c7d1e6e",
+      "target_ref": "file--1f3671bc-ae61-5a2d-969b-43de4142135f",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--e229c458-7f4c-446f-a3ce-d2437cd23fa8",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "extracted-from",
+      "description": "Extracted from gadget.7z [ART]",
+      "source_ref": "file--889b1ecd-a3e2-5788-9003-23cc4c7d1e6e",
+      "target_ref": "file--c1abfbf8-dd1b-5d4d-b7c7-784ec17b75bd",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--e129b896-1ab7-4f5c-8ad2-da95cfbcdeb5",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "extracted-from",
+      "description": "Extracted from gadget.7z [ART]",
+      "source_ref": "file--1f3671bc-ae61-5a2d-969b-43de4142135f",
+      "target_ref": "file--c1abfbf8-dd1b-5d4d-b7c7-784ec17b75bd",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--73af3260-c2e0-4b2e-9c93-002d99328aa2",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "extracted-from",
+      "description": "Extracted from gadget.7z [ART]",
+      "source_ref": "file--9c005da6-b0ab-5939-bde5-378f4498f97c",
+      "target_ref": "file--c1abfbf8-dd1b-5d4d-b7c7-784ec17b75bd",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--85388382-f35e-408b-975a-315d230cff97",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "downloaded-from",
+      "description": "Served again since 2026-11-23 [ADV]",
+      "source_ref": "file--0c467bf5-6e42-5926-a140-937cd5471964",
+      "target_ref": "url--907e55cc-ce20-5731-960f-522df6e91f8e",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--3ae2e0d9-26f9-418e-b6a9-99ceb2c7669d",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--74015720-f982-4013-a959-8ac0573410d0",
+      "target_ref": "malware--8931c984-f529-4ad2-84dd-9bf841e53674",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--eee3fc33-d6f1-4db3-943f-774c94cec6a1",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "based-on",
+      "source_ref": "indicator--74015720-f982-4013-a959-8ac0573410d0",
+      "target_ref": "file--bf78c99a-ad92-5e6f-94ec-38f516b78a6a",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--75879e8b-6cb4-4737-a59f-45281f254f9a",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--dad1dc55-ddd7-40cd-ae6a-8a95ab0013f0",
+      "target_ref": "malware--8931c984-f529-4ad2-84dd-9bf841e53674",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--52cc1627-b3bd-4095-a392-051342c7926d",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "based-on",
+      "source_ref": "indicator--dad1dc55-ddd7-40cd-ae6a-8a95ab0013f0",
+      "target_ref": "file--1289abda-3471-5fdb-b9f4-36f7a86d76ee",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--c684d69c-68df-4dbf-b2ce-5d2ec1eb63f8",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--637aacb6-dd3a-42a9-babf-a7551343c00c",
+      "target_ref": "malware--8931c984-f529-4ad2-84dd-9bf841e53674",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--2af945cd-632a-4f5a-8eff-dd58621489a7",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "based-on",
+      "source_ref": "indicator--637aacb6-dd3a-42a9-babf-a7551343c00c",
+      "target_ref": "file--c1abfbf8-dd1b-5d4d-b7c7-784ec17b75bd",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--351d65c7-316e-4560-a7aa-d735958a8546",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--09c81e97-a641-4dde-b53a-a7e564a2bfa6",
+      "target_ref": "malware--8931c984-f529-4ad2-84dd-9bf841e53674",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--aecc4f99-05db-4416-9580-9f4d6eb7a578",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "based-on",
+      "source_ref": "indicator--09c81e97-a641-4dde-b53a-a7e564a2bfa6",
+      "target_ref": "domain-name--7d166903-93fc-50c0-86d0-ff02618be3b6",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--66f1dc76-cfb2-4850-99d4-a5b74a84023c",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--15796788-dceb-4297-b644-b78bd084926e",
+      "target_ref": "malware--8931c984-f529-4ad2-84dd-9bf841e53674",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--835664c6-4c86-44f5-aada-4a1989c328af",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "based-on",
+      "source_ref": "indicator--15796788-dceb-4297-b644-b78bd084926e",
+      "target_ref": "url--c6d4c0dd-5c34-5f4e-bb7a-1e211dc1ccea",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--45254228-a3db-425f-aa0e-cb05b4aaba5c",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--9a3e0286-3ae0-41e7-872d-1039e6d0d955",
+      "target_ref": "malware--8931c984-f529-4ad2-84dd-9bf841e53674",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--0323e041-a223-4029-bea7-8bd69e8ba7e5",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "based-on",
+      "source_ref": "indicator--9a3e0286-3ae0-41e7-872d-1039e6d0d955",
+      "target_ref": "file--21210cbb-44e3-510c-9a64-96ee1cc9f171",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--4e6c1a44-bf19-4970-b3f9-4c6456e637f4",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--7e82c884-3bfb-49cb-b8e2-aec852c47d0c",
+      "target_ref": "malware--8931c984-f529-4ad2-84dd-9bf841e53674",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--8fcb6fcb-95db-461e-93ff-5cbf1bae2e2a",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "based-on",
+      "source_ref": "indicator--7e82c884-3bfb-49cb-b8e2-aec852c47d0c",
+      "target_ref": "windows-registry-key--5b074a2a-9198-5b40-be7c-117498d2f1f3",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--df813da2-f207-426b-8622-7ac7ed01d53a",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--e62df0cd-352f-4597-b59a-c64244e22861",
+      "target_ref": "malware--8931c984-f529-4ad2-84dd-9bf841e53674",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--0b883016-671e-451e-b260-889f32d792f3",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "based-on",
+      "source_ref": "indicator--e62df0cd-352f-4597-b59a-c64244e22861",
+      "target_ref": "windows-registry-key--cc7052ed-c3a6-5145-ac5d-be6c7b487d35",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--238ffc7c-d69b-4c59-b936-5b7b1c2874ec",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--57df9a64-6155-4e5f-9ba3-24202b6e0947",
+      "target_ref": "malware--8931c984-f529-4ad2-84dd-9bf841e53674",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--f5ae6d1c-04a3-45f7-9aed-cb8257523bd8",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "based-on",
+      "source_ref": "indicator--57df9a64-6155-4e5f-9ba3-24202b6e0947",
+      "target_ref": "file--48423343-09c9-54aa-8afe-6705261db090",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--907531de-ffa4-4f22-b196-65f826807860",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--c254f917-2f5a-4ede-ad07-d902dd728582",
+      "target_ref": "malware--8931c984-f529-4ad2-84dd-9bf841e53674",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--d934d318-dde9-43fa-96fa-3acab8e77004",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "based-on",
+      "source_ref": "indicator--c254f917-2f5a-4ede-ad07-d902dd728582",
+      "target_ref": "file--037e9296-1062-5f83-a8c4-d6005c313c68",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--d59ca0ae-acdb-4579-9634-25a95dc257d9",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--2f30bb89-09c8-45b7-a865-777363638302",
+      "target_ref": "malware--8931c984-f529-4ad2-84dd-9bf841e53674",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--6c5564ce-d841-4875-9b80-4c1fe6c56372",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "based-on",
+      "source_ref": "indicator--2f30bb89-09c8-45b7-a865-777363638302",
+      "target_ref": "file--d7cdefbd-4a63-5f25-abbd-59c0929c25f2",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--cc6ff600-2210-4424-aa29-50da17ce64ab",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--a0f3a8b8-1304-4199-a1a5-4603a49b3e88",
+      "target_ref": "malware--8931c984-f529-4ad2-84dd-9bf841e53674",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--087b6bcf-009e-48ff-8062-b836e44a851b",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "based-on",
+      "source_ref": "indicator--a0f3a8b8-1304-4199-a1a5-4603a49b3e88",
+      "target_ref": "file--ef81c566-dd74-5d34-9865-bc0adbd62a5a",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--f36ecb34-6553-4052-b525-c8f41f51578d",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--4ecb2094-89d6-4c71-acd9-46b2641cada3",
+      "target_ref": "malware--8931c984-f529-4ad2-84dd-9bf841e53674",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--c6da0d4b-e8b3-4d45-b9e0-46c670525fc8",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "based-on",
+      "source_ref": "indicator--4ecb2094-89d6-4c71-acd9-46b2641cada3",
+      "target_ref": "file--57bb95d7-df8a-5d5b-93cb-a0fc2c347d1d",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--9a9b0705-c75c-4f46-8b41-4b59487d432a",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--8f119d29-e0e2-4fa8-b4d0-81183bbacb37",
+      "target_ref": "malware--8931c984-f529-4ad2-84dd-9bf841e53674",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--085e5783-be51-4f73-b0c5-11a795fd2670",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "based-on",
+      "source_ref": "indicator--8f119d29-e0e2-4fa8-b4d0-81183bbacb37",
+      "target_ref": "file--8bc075bb-11a1-5e91-8878-574ba60731e7",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--403c3a9e-a864-4a49-b6d4-8568aa0369a6",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--7470c93c-ff5b-49e0-9012-1c406018225e",
+      "target_ref": "malware--8931c984-f529-4ad2-84dd-9bf841e53674",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--052bd93d-42f5-466f-87e4-16590445df53",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "based-on",
+      "source_ref": "indicator--7470c93c-ff5b-49e0-9012-1c406018225e",
+      "target_ref": "file--889b1ecd-a3e2-5788-9003-23cc4c7d1e6e",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--41e27f36-7ca8-4c18-bd6e-93b86d1a8b2b",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--74dfe00b-9600-4f92-af2c-88cea0fb156d",
+      "target_ref": "malware--8931c984-f529-4ad2-84dd-9bf841e53674",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a6b7e183-5607-4544-8a66-367416d68907",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "based-on",
+      "source_ref": "indicator--74dfe00b-9600-4f92-af2c-88cea0fb156d",
+      "target_ref": "file--1f3671bc-ae61-5a2d-969b-43de4142135f",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--0339017e-6a75-4ee8-9121-c324fa9e23c2",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--9549e57b-e3c6-4464-93f6-e3d38dba0819",
+      "target_ref": "malware--8931c984-f529-4ad2-84dd-9bf841e53674",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--73fb1a52-70f4-485c-a8d5-8a4289e21104",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "based-on",
+      "source_ref": "indicator--9549e57b-e3c6-4464-93f6-e3d38dba0819",
+      "target_ref": "file--9c005da6-b0ab-5939-bde5-378f4498f97c",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--b133497e-a64c-4942-b749-5cad89f52825",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "uses",
+      "description": "Installeur remplacé sur le serveur de l'éditeur, relayé par WinGet et par une mise à jour automatique tierce.",
+      "source_ref": "campaign--06e9a92e-e651-49af-9259-f0bb8cc30fef",
+      "target_ref": "attack-pattern--bd369cd9-abb8-41ce-b5bb-fff23ee86c00",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--1fae1308-497f-4711-8d83-181f520c02dd",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "uses",
+      "description": "L'utilisateur lance l'installeur (cas du téléchargement manuel).",
+      "source_ref": "campaign--06e9a92e-e651-49af-9259-f0bb8cc30fef",
+      "target_ref": "attack-pattern--232b7f21-adf9-4b42-b936-b9d6f7df856e",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--3e525a82-0e5e-4a71-b284-cd7297e48ba4",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "uses",
+      "description": "pythonw.exe -m zippal, -m pytorch_rua, client winwheel.",
+      "source_ref": "campaign--06e9a92e-e651-49af-9259-f0bb8cc30fef",
+      "target_ref": "attack-pattern--cc3502b5-30cc-4473-ad48-42d51a6ef6d1",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--224727b6-82a4-4d41-a270-f5bec6d4399c",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "uses",
+      "description": "\\DefualtAutoUpdateForWindows, toutes les minutes.",
+      "source_ref": "campaign--06e9a92e-e651-49af-9259-f0bb8cc30fef",
+      "target_ref": "attack-pattern--005a06c6-14bf-4118-afa0-ebcd8aebb0c9",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--0c1adc22-3992-4278-850a-5bb52844c450",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "uses",
+      "description": "sitecustomize.pyc chargé à chaque démarrage de l'interpréteur.",
+      "source_ref": "campaign--06e9a92e-e651-49af-9259-f0bb8cc30fef",
+      "target_ref": "attack-pattern--c5087385-9b7c-4488-9923-d9e370bf08df",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--989b98ad-2a0c-46d8-9e90-8cae0d0f06be",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "uses",
+      "description": "CMSTPLUA / ICMLuaUtil, puis tâche élevée SysUpd_tmp_task_add.",
+      "source_ref": "campaign--06e9a92e-e651-49af-9259-f0bb8cc30fef",
+      "target_ref": "attack-pattern--120d5519-3098-4e1c-9191-2aa61232f073",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--da23e04e-54ba-4aea-ad50-997f05abd4a2",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "uses",
+      "description": "Valeur SD et XML de la tâche supprimés (Tarrask).",
+      "source_ref": "campaign--06e9a92e-e651-49af-9259-f0bb8cc30fef",
+      "target_ref": "attack-pattern--22905430-4901-4c2a-84f6-98243cb173f8",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--409f027b-e6e9-406a-9ef7-4ab9f9a673e4",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "uses",
+      "description": "gadget.7z protégée par mot de passe.",
+      "source_ref": "campaign--06e9a92e-e651-49af-9259-f0bb8cc30fef",
+      "target_ref": "attack-pattern--0d91b3c0-5e50-47c3-949a-2a796f04d144",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--3b5a3467-3555-4b65-a3c1-1b8209637d93",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "uses",
+      "description": "XML de la tâche et tâches éphémères supprimés.",
+      "source_ref": "campaign--06e9a92e-e651-49af-9259-f0bb8cc30fef",
+      "target_ref": "attack-pattern--d63a3fb8-9452-4e9d-a60a-54be68d5998c",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--f4e759a7-99f5-417f-a6a5-f057ee8f6582",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "uses",
+      "description": "PEB maquillé en C:\\Windows\\explorer.exe.",
+      "source_ref": "campaign--06e9a92e-e651-49af-9259-f0bb8cc30fef",
+      "target_ref": "attack-pattern--42e8de7b-37b2-4258-905a-6897815e58e0",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--5603fb34-9fc5-4f20-9abf-307c62ed60a1",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "uses",
+      "description": "Noms imitant des tâches Windows et Google.",
+      "source_ref": "campaign--06e9a92e-e651-49af-9259-f0bb8cc30fef",
+      "target_ref": "attack-pattern--7bdca9d5-d500-4d7d-8c52-5fd47baf4c0c",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--2caff6b7-9809-414a-be77-981e1a6df1c3",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "uses",
+      "description": "Modification des dates de fichiers (Relatech).",
+      "source_ref": "campaign--06e9a92e-e651-49af-9259-f0bb8cc30fef",
+      "target_ref": "attack-pattern--47f2d673-ca62-47e9-929b-1b0be9657611",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--c1aa7f6c-457c-43df-a32e-c3a85a9b1fb0",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "uses",
+      "description": "Liste de 1 208 processus d'antivirus (Relatech).",
+      "source_ref": "campaign--06e9a92e-e651-49af-9259-f0bb8cc30fef",
+      "target_ref": "attack-pattern--cba37adb-d6fb-4610-b069-dd04c0643384",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--19cd7259-5ce8-4d20-a628-f7423ca93269",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "uses",
+      "description": "Flux vidéo de l'écran (pystreams).",
+      "source_ref": "campaign--06e9a92e-e651-49af-9259-f0bb8cc30fef",
+      "target_ref": "attack-pattern--0259baeb-9f63-4c69-bf10-eb038c390688",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--7a3926e1-202e-475b-85db-4a00b5ee7f6b",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "uses",
+      "description": "WebSocket vers un sous-domaine CloudFront.",
+      "source_ref": "campaign--06e9a92e-e651-49af-9259-f0bb8cc30fef",
+      "target_ref": "attack-pattern--df8b2a25-8bdf-4856-953c-a04372b1c161",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a31f7140-2841-4a44-8266-6e89e384ddf1",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "uses",
+      "description": "AES-256-GCM, clé MD5(SALT) commune à toutes les victimes.",
+      "source_ref": "campaign--06e9a92e-e651-49af-9259-f0bb8cc30fef",
+      "target_ref": "attack-pattern--24bfaeba-cb0d-4525-b3dc-507c77ecec41",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--71af8002-d039-408f-ba7d-e181fdf36e39",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "uses",
+      "description": "Envoi vers un stockage MinIO/S3 (Relatech).",
+      "source_ref": "campaign--06e9a92e-e651-49af-9259-f0bb8cc30fef",
+      "target_ref": "attack-pattern--bf1b6176-597c-4600-bfcd-ac989670f96b",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--c6124cb3-f76c-4c9a-8f0e-667c305f73c7",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "uses",
+      "description": "Valeur SD de la tâche supprimée dans TaskCache\\Tree.",
+      "source_ref": "campaign--06e9a92e-e651-49af-9259-f0bb8cc30fef",
+      "target_ref": "attack-pattern--57340c81-c025-4189-8fa0-fc7ede51bae4",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--42d1a584-3029-4942-9235-5d257c87368e",
+      "created_by_ref": "identity--0a2aefa3-316f-4c61-aa49-6ab25734b9e3",
+      "created": "2026-12-15T00:00:00.000Z",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "relationship_type": "uses",
+      "description": "Tunnels KCP de l'implant (Relatech).",
+      "source_ref": "campaign--06e9a92e-e651-49af-9259-f0bb8cc30fef",
+      "target_ref": "attack-pattern--4fe28b27-b13c-453e-a386-c2ef362a573b",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    }
+  ]
+}

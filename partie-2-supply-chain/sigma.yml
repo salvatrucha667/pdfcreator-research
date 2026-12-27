@@ -1,0 +1,102 @@
+# Règles Sigma : compromission de PDFCreator 6.3.1 (novembre 2026)
+# RPT-2026-002 · salvatrucha667 · TLP:CLEAR
+# Nécessitent Sysmon (événements 1, 12, 13, 14 et 22) ou une télémétrie équivalente.
+title: Tache planifiee DefualtAutoUpdateForWindows (supply chain PDFCreator / NoMachine)
+id: 51dabde3-7e3e-45eb-8b59-29662e0a6a5b
+status: experimental
+description: Cle TaskCache de la tache cachee deposee par les installeurs PDFCreator 6.3.1 et NoMachine 10.2.3_1 trojanises.
+references:
+  - https://www.pdfforge.org/_target/0efbf54449c487a71571c74cb788b13e1f4ec37a/advisory_notice_en.pdf
+author: salvatrucha667
+date: 2026-12-14
+tags:
+  - attack.persistence
+  - attack.t1053.005
+  - attack.defense-evasion
+  - attack.t1564
+logsource:
+  product: windows
+  category: registry_event
+detection:
+  selection:
+    TargetObject|contains: '\Schedule\TaskCache\Tree\DefualtAutoUpdateForWindows'
+  condition: selection
+falsepositives:
+  - Aucun connu (faute d'orthographe propre au malware)
+level: critical
+---
+title: Python embarque et extraction de gadget.7z (zippal / pytorch_rua / privescreen)
+id: 30cfda5a-0574-432a-b8d5-51d72ecd4caf
+status: experimental
+description: pythonw.exe execute depuis le dossier python depose dans PDFCreator ou NoMachine, ou avec les modules de la campagne, et extraction de l'archive avec son mot de passe code en dur.
+author: salvatrucha667
+date: 2026-12-14
+tags:
+  - attack.execution
+  - attack.t1059.006
+  - attack.t1027.013
+logsource:
+  product: windows
+  category: process_creation
+detection:
+  selection_img:
+    Image|endswith: '\pythonw.exe'
+  selection_path:
+    - Image|contains:
+        - '\PDFCreator\python\'
+        - '\NoMachine\python\'
+    - CommandLine|contains:
+        - '-m zippal'
+        - '-m pytorch_rua'
+        - '-m privescreen'
+        - 'C:\Windows\explorer.exe'
+  selection_7z:
+    Image|endswith: '\7z.exe'
+    CommandLine|contains: '-p123qweQWE'
+  condition: (selection_img and selection_path) or selection_7z
+falsepositives:
+  - Peu probables
+level: high
+---
+title: Suppression de la valeur SD d'une tache planifiee (technique Tarrask)
+id: f6843ecf-2ac4-4ae4-9d28-3d89ea9e8590
+status: experimental
+description: Une valeur SD supprimee sous TaskCache\Tree rend la tache invisible tout en la laissant active.
+references:
+  - https://www.microsoft.com/en-us/security/blog/2022/04/12/tarrask-malware-uses-scheduled-tasks-for-defense-evasion/
+author: salvatrucha667
+date: 2026-12-14
+tags:
+  - attack.defense-evasion
+  - attack.t1564
+logsource:
+  product: windows
+  category: registry_delete
+detection:
+  selection:
+    EventType: DeleteValue
+    TargetObject|contains: '\Schedule\TaskCache\Tree\'
+    TargetObject|endswith: '\SD'
+  condition: selection
+falsepositives:
+  - Rares ; la suppression normale d'une tache retire la cle entiere
+level: high
+---
+title: Resolution du domaine C2 CloudFront de la campagne
+id: dcbc6777-511b-44da-b8d1-a64b97287be1
+status: experimental
+author: salvatrucha667
+date: 2026-12-14
+tags:
+  - attack.command-and-control
+  - attack.t1071.001
+logsource:
+  product: windows
+  category: dns_query
+detection:
+  selection:
+    QueryName: 'd137ukgg9ynlmn.cloudfront.net'
+  condition: selection
+falsepositives:
+  - Aucun connu (ne jamais bloquer cloudfront.net dans son ensemble)
+level: critical
